@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Novo Professor{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/professores.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="professores-card-header">
+        <h2>➕ Cadastrar Novo Professor</h2>
+    </div>
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" placeholder="Ex: Carlos Mendes">
+
+    <label for="disciplina">Disciplina</label>
+    <select id="disciplina">
+        <option>Matemática</option>
+        <option>Português</option>
+        <option>Física</option>
+        <option>Informática</option>
+    </select>
+
+    <a href="{% url 'professores:lista' %}" class="btn btn-verde">Salvar Professor</a>
+    <a href="{% url 'professores:lista' %}" class="btn"
+        style="background:#757575;color:white;margin-left:8px;">Cancelar</a>
+</div>
+{% endblock %}

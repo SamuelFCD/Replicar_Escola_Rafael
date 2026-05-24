@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Lista de Professores{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/professores.css' %}">
+{% endblock %}
+
+{% block content %}
+<h2 class="professores-page-title">📋 Professores Cadastrados <span class="professores-badge">1 professor</span></h2>
+<a href="{% url 'professores:novo' %}" class="btn btn-verde" style="margin-bottom:16px; display:inline-block;">➕ Novo
+    Professor</a>
+<table>
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Nome</th>
+            <th>Disciplina</th>
+            <th>Ação</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>P001</td>
+            <td>Carlos Mendes</td>
+            <td>Matemática</td>
+            <td><a href="{% url 'professores:detalhe' %}" class="btn btn-azul">Ver</a></td>
+        </tr>
+    </tbody>
+</table>
+{% endblock %}

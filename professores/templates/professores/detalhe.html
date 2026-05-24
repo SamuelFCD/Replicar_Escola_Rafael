@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Detalhe do Professor{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/professores.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="professores-card-header">
+        <h2>🧑‍🏫 Perfil do Professor</h2>
+    </div>
+    <table>
+        <tr>
+            <th>Código</th>
+            <td>P001</td>
+        </tr>
+        <tr>
+            <th>Nome</th>
+            <td>Carlos Mendes</td>
+        </tr>
+        <tr>
+            <th>Disciplina</th>
+            <td>Matemática</td>
+        </tr>
+        <tr>
+            <th>Status</th>
+            <td><span class="professores-badge">✅ Ativo</span></td>
+        </tr>
+    </table>
+    <br>
+    <a href="{% url 'professores:lista' %}" class="btn btn-verde">← Voltar para Lista</a>
+</div>
+{% endblock %}

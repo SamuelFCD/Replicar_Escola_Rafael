@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Sistema Escolar — Home{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock extra_css %}
+
+{% block main_title %}
+    <h1>Bem-vindo ao Sistema de Gestão Escolar</h1>
+    <p>Este é o protótipo do sistema de gestão escolar do IFRN.</p>
+{% endblock main_title %}
+
+{% block content %}
+    <p>Utilize o menu para navegar entre as seções.</p>
+{% endblock content %}
